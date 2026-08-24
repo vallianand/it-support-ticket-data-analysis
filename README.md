@@ -124,9 +124,60 @@ The interactive Power BI dashboard provides insights into:
 - Category-wise ticket performance
 - Operational bottlenecks
 
-### **Dashboard Preview**
-
-_Add your Power BI dashboard screenshot here._
+### **Dashboard Preview**_
 
 ```text
 ![IT Support Ticket Dashboard](dashboard_screenshot.png)
+
+
+🔍 ### **Key Insights**
+
+The analysis focuses on identifying:
+Ticket categories with higher resolution times
+Priority levels associated with SLA breaches
+Periods with increased ticket volume
+Operational areas contributing to delayed resolution
+Patterns affecting overall support efficiency
+Note: Actual numerical insights can be added based on the final analysis results.
+💡 Business Recommendations
+Based on the analysis, organizations can consider:
+Prioritizing high-impact tickets based on SLA risk.
+Monitoring categories with consistently high resolution times.
+Identifying recurring ticket types and creating self-service solutions.
+Improving resource allocation during high-volume periods.
+Regularly monitoring SLA performance through Power BI dashboards.
+📁 Project Structure
+IT-Support-Ticket-Analysis/
+│
+├── it_support_ticket_enterprise_bigdata.csv
+├── IT_Support_Ticket_Analysis.ipynb
+├── IT_Support_Ticket_Dashboard_Report.pdf
+├── dashboard_screenshot.png
+└── README.md
+▶️ How to Run
+Python Analysis
+Clone this repository.
+Open IT_Support_Ticket_Analysis.ipynb.
+Upload the dataset.
+Run the notebook cells sequentially.
+Review the data cleaning, analysis, visualizations, and insights.
+Power BI Dashboard
+Open Power BI Desktop.
+Load the cleaned dataset.
+Open or create the Power BI report.
+Review the interactive dashboard and KPIs.
+📌 Project Outcomes
+This project demonstrates practical experience in:
+Data cleaning and preprocessing
+Exploratory Data Analysis
+Feature engineering
+Business-oriented data analysis
+KPI development
+Power BI dashboard creation
+Data visualization
+Data-driven recommendations
+👩‍💻 Author
+Valli A
+Data Analyst | Power BI | Excel | SQL | Python
+🔗 GitHub: https://github.com/vallianand⁠�
+🔗 LinkedIn: https://www.linkedin.com/in/valli-a-89466b20b/⁠�
