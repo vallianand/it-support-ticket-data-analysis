@@ -1,118 +1,221 @@
-# 📘 Enterprise IT Support Ticket Analysis Project
+📊 Enterprise IT Support Ticket Analysis
 
-## 📝 Description  
-This project focuses on **data cleaning, preprocessing, exploratory data analysis (EDA), and dashboard creation** for an **Enterprise IT Support Ticket dataset** using **Python and Power BI**.  
-The goal of this analysis is to understand ticket patterns, SLA breaches, resolution efficiency, and operational bottlenecks to support **data-driven decision making** in IT support operations.
+📌 Project Overview
 
----
+This project analyzes enterprise IT support ticket data to identify ticket trends, SLA breaches, resolution efficiency, and operational bottlenecks.
 
-## ⚙️ Getting Started  
-
-### 🔧 Dependencies  
-- Python 3.9+  
-- Google Colab / Jupyter Notebook  
-- Pandas  
-- NumPy  
-- Matplotlib  
-- Seaborn  
-- Power BI Desktop  
-- GitHub (for version control)
+The analysis combines Python for data cleaning and exploratory analysis with Power BI for interactive dashboarding, helping IT support teams make data-driven operational decisions.
 
 ---
 
-### 💻 Installing  
-1. Clone or download this repository.  
-2. Upload the dataset CSV file to Google Colab or local environment.  
-3. Open the Python notebook (`.ipynb`) in Google Colab.  
-4. Run the cells sequentially for data cleaning, EDA, and analysis.  
-5. Open Power BI and load the cleaned dataset for dashboard creation.
+🎯 Business Objective
+
+The main objective is to understand IT support performance and identify areas that can improve:
+
+- Ticket resolution efficiency
+- SLA compliance
+- Support team performance
+- Ticket prioritization
+- Operational bottlenecks
 
 ---
 
-## ▶️ Executing Program  
+❓ Key Business Questions
 
-### 🚀 How to Run  
-1. Load the dataset using Pandas.  
-2. Perform **Stage 1 – Dataset understanding and basic EDA**.  
-3. Perform **Stage 2 – Data cleaning and preprocessing**.  
-4. Perform **Stage 3 – Exploratory Data Analysis (EDA) with visualizations**.  
-5. Build an interactive **Power BI dashboard** using the processed dataset.  
-6. Review insights and business recommendations from the final report.
+- How many support tickets are being generated?
+- What percentage of tickets breach the SLA?
+- Which ticket categories have the highest resolution time?
+- Which priority levels contribute most to SLA breaches?
+- What are the major trends in ticket volume?
+- Where are the key operational bottlenecks?
 
-### 🧩 Example Code  
-```python
-import pandas as pd
+---
 
-df = pd.read_csv("it_support_ticket_enterprise_bigdata.csv")
-df.head()
+🛠️ Tools & Technologies
 
-## Features Implemented
+- Python – Data cleaning, preprocessing and EDA
+- Pandas – Data manipulation
+- NumPy – Numerical analysis
+- Matplotlib & Seaborn – Data visualization
+- Power BI – Interactive dashboard and reporting
+- Excel/CSV – Data source and preparation
+- GitHub – Version control and portfolio
 
-* Data Cleaning (handling missing values and duplicates)
+---
 
-* Data Type Conversion and Feature Engineering
+📂 Dataset
 
-* Univariate, Bivariate, and Multivariate Analysis
+The dataset contains enterprise IT support ticket information such as:
 
-* SLA Breach and Resolution Time Analysis
+- Ticket ID
+- Ticket Category
+- Priority
+- Status
+- Resolution Time
+- SLA Status
+- Assignment/Support information
+- Ticket dates and timestamps
 
-* Correlation and Trend Analysis
+«Note: The dataset is used for portfolio and learning purposes.»
 
-* Business-focused Insights and Recommendations
+---
 
-* Interactive Dashboard creation in Power BI
+🔄 Data Analysis Workflow
 
-📊 Types of Analysis Performed
+1. Data Understanding
 
-## Descriptive Analysis – Understanding ticket distribution and trends
+- Inspected dataset structure and columns
+- Checked data types
+- Identified missing values and duplicates
+- Reviewed ticket distributions
 
-## Diagnostic Analysis – Identifying reasons behind SLA breaches
+2. Data Cleaning
 
-## Predictive Analysis (Trend-based) – Observing future behavior using patterns
+- Handled missing values
+- Removed duplicate records
+- Converted columns to appropriate data types
+- Standardized categorical and date fields
 
-## Prescriptive Analysis – Recommending actions to improve IT support performance
+3. Feature Engineering
 
-### Project Files
+Created analytical features such as:
 
-* it_support_ticket_enterprise_bigdata.csv – Dataset
+- Resolution Time
+- SLA Breach Flag
+- Ticket Priority Groups
+- Time-based ticket trends
 
-* IT_Support_Ticket_Analysis.ipynb – Python analysis notebook
+4. Exploratory Data Analysis
 
-* IT_Support_Ticket_Dashboard_Report.pdf – Dashboard and insights report
+Performed:
 
-### Help
+- Univariate analysis
+- Bivariate analysis
+- Multivariate analysis
+- Trend analysis
+- Correlation analysis
+- SLA breach analysis
+- Resolution time analysis
 
-* If Python does not load correctly in Power BI:
+---
 
-*Ensure Python is installed and added to system PATH
+📊 Key Performance Indicators (KPIs)
 
-*Configure Python path in Power BI (Options → Python scripting)
+The Power BI dashboard tracks important IT support KPIs including:
 
-* Restart Power BI after configuration
+- Total Tickets
+- Open Tickets
+- Closed Tickets
+- SLA Breach %
+- Average Resolution Time
+- Tickets by Priority
+- Tickets by Category
+
+---
+
+📈 Power BI Dashboard
+
+The interactive Power BI dashboard provides insights into:
+
+- Ticket volume and trends
+- SLA compliance
+- Resolution efficiency
+- Priority-wise ticket distribution
+- Category-wise ticket performance
+- Operational bottlenecks
+
+Dashboard Preview
+
+Add your Power BI dashboard screenshot here.
+
+Example:
+
+"IT Support Ticket Dashboard" (dashboard_screenshot.png)
+
+---
+
+🔍 Key Insights
+
+The analysis focuses on identifying:
+
+- Ticket categories with higher resolution times
+- Priority levels associated with SLA breaches
+- Periods with increased ticket volume
+- Operational areas contributing to delayed resolution
+- Patterns affecting overall support efficiency
+
+«Add the actual numerical findings from your analysis here to make the project more impactful.»
+
+---
+
+💡 Business Recommendations
+
+Based on the analysis, organizations can consider:
+
+1. Prioritizing high-impact tickets based on SLA risk.
+2. Monitoring categories with consistently high resolution times.
+3. Identifying recurring ticket types and creating self-service solutions.
+4. Improving resource allocation during high-volume periods.
+5. Regularly monitoring SLA performance through Power BI dashboards.
+
+---
+
+📁 Project Structure
+
+IT-Support-Ticket-Analysis/
+│
+├── it_support_ticket_enterprise_bigdata.csv
+├── IT_Support_Ticket_Analysis.ipynb
+├── IT_Support_Ticket_Dashboard_Report.pdf
+├── dashboard_screenshot.png
+└── README.md
+
+---
+
+▶️ How to Run
+
+Python Analysis
+
+1. Clone this repository.
+2. Open "IT_Support_Ticket_Analysis.ipynb".
+3. Upload the dataset.
+4. Run the notebook cells sequentially.
+5. Review the cleaning process, visualizations and insights.
+
+Power BI Dashboard
+
+1. Open Power BI Desktop.
+2. Load the cleaned dataset.
+3. Create or open the Power BI report.
+4. Review the interactive dashboard and KPIs.
+
+---
+
+📌 Project Outcomes
+
+This project demonstrates practical experience in:
+
+- Data cleaning and preprocessing
+- Exploratory Data Analysis
+- Feature engineering
+- Business-oriented data analysis
+- KPI development
+- Power BI dashboard creation
+- Data-driven recommendations
+
+---
 
 👩‍💻 Author
 
-Valli Anandhan
-Data Analyst | Python | Power BI | SQL
+Valli A
 
-GitHub: https://github.com/vallianand
+Data Analyst | Power BI | Excel | SQL | Python
 
-LinkedIn: https://www.linkedin.com/in/valli-a-89466b20b/
+🔗 GitHub: https://github.com/vallianand
+🔗 LinkedIn: https://www.linkedin.com/in/valli-a-89466b20b/
 
-🕒 Version History
-
-1. v1.0 – Dataset Collection & Initial EDA
-
-2. v1.1 – Data Cleaning & Feature Engineering
-
-3. v1.2 – EDA Visualizations & Insights
-
-4. v1.3 – Power BI Dashboard & Final Report
+---
 
 📄 License
 
-This project is open-source and free to use for learning and portfolio purposes.
-
-🙌 Acknowledgments
-
-This project is inspired by real-world enterprise IT support operations and data analytics best practices.
+This project is created for learning and portfolio purposes.
